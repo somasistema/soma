@@ -9,7 +9,8 @@ import { fetchResiliente } from "./fetch-resiliente";
 // do client ter chance de estabelecer a sessão.
 // /parte/[token] (cliente preenche os dados) e /aprovar/[token] (cliente lê e
 // aprova a minuta) também são páginas por link, sem login.
-const ROTAS_PUBLICAS = ["/login", "/aceite", "/auth", "/parte", "/aprovar"];
+// /contratar é a contratação dos serviços da Soma (aceite dos termos).
+const ROTAS_PUBLICAS = ["/login", "/aceite", "/auth", "/parte", "/aprovar", "/contratar"];
 
 export async function updateSession(request: NextRequest) {
   let supabaseResponse = NextResponse.next({ request });

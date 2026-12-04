@@ -1,5 +1,6 @@
 import {
   Building2,
+  FileSignature,
   History,
   MapPin,
   PackageOpen,
@@ -67,6 +68,19 @@ export default function ConfiguracoesPage() {
             <p className="text-sm text-muted-foreground">
               Textos-base de contrato que o Jurídico monta e versiona — a minuta de cada processo
               é gerada a partir de um deles.
+            </p>
+          </CardContent>
+        </Card>
+      </Link>
+      <Link href="/configuracoes/contratacoes">
+        <Card className="h-full transition-colors hover:border-brand">
+          <CardHeader className="flex-row items-center gap-2 space-y-0">
+            <FileSignature className="h-5 w-5 text-accent" />
+            <CardTitle>Contratações</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="text-sm text-muted-foreground">
+              Contrato de serviços da Soma pelo link: quem aceitou, o que escolheu e a edição dos termos e valores.
             </p>
           </CardContent>
         </Card>

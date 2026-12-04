@@ -6,7 +6,7 @@ const COR_ACCENT = "#B8863C";
 
 // Nome vem de campo digitado por Master ou do payer da Mercado Pago —
 // nunca confiar isso como HTML puro dentro do e-mail.
-function escaparHtml(texto: string) {
+export function escaparHtml(texto: string) {
   return texto
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
@@ -19,7 +19,7 @@ function escaparHtml(texto: string) {
 // inline (cliente de e-mail não roda CSS externo/Tailwind). Logo
 // referenciada pela URL absoluta do próprio deploy, não em base64
 // (Gmail/Outlook costumam bloquear imagem embutida).
-function casca({ tituloInterno, corpoHtml }: { tituloInterno: string; corpoHtml: string }) {
+export function casca({ tituloInterno, corpoHtml }: { tituloInterno: string; corpoHtml: string }) {
   const siteUrl = getSiteUrl() ?? "https://www.somasoluti.com.br";
   const logoUrl = `${siteUrl}${logoSoma.src}`;
 
@@ -60,7 +60,7 @@ function casca({ tituloInterno, corpoHtml }: { tituloInterno: string; corpoHtml:
 </html>`;
 }
 
-function botao(texto: string, link: string) {
+export function botao(texto: string, link: string) {
   return `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:24px 0;">
     <tr>
       <td style="border-radius:10px; background-color:${COR_ACCENT};">
